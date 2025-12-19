@@ -60,7 +60,7 @@ def take_note():
 def get_weather(city):
     """Fetch the weather for a given city."""
     try:
-        api_key = "fbdad694f63f31080fb3d97bb39881c7"  # Replace with your API key
+        api_key = "API_KEY"  # Replace with your API key
         url = f"http://api.openweathermap.org/data/2.5/weather?q={city}&appid={api_key}&units=metric"
         response = requests.get(url)
         weather_data = response.json()
