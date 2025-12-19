@@ -1,0 +1,6 @@
+pyttsx3
+SpeechRecognition
+pywhatkit
+wikipedia
+requests
+googletrans==4.0.0-rc1
